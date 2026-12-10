@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Quiron.Expression/11.0.0": {
+        "runtime": {
+          "Quiron.Expression.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Quiron.Expression/11.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

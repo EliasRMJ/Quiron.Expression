@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Quiron.Expression</id>
+    <version>11.0.0</version>
+    <title>Quiron.Expression</title>
+    <authors>EliasRMJ</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>quiron-package.png</icon>
+    <readme>README.md</readme>
+    <description>Package used to convert filters coming from a 'ViewModel' coming from the controller to an expression recognized by one understood in the 'EntityFrameworkCore'.</description>
+    <releaseNotes>Update package with latest features and bug fixes</releaseNotes>
+    <copyright>MIT</copyright>
+    <tags>quiron,expression</tags>
+    <repository type="git" url="https://github.com/EliasRMJ/Quiron.Expression" commit="769926daad7f7e8b004ad3fc50797018502ae712" />
+    <dependencies>
+      <group targetFramework="net11.0" />
+    </dependencies>
+    <contentFiles>
+      <files include="any/net11.0/quiron-package.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Meus Projetos GUI\SGS V_W\Quiron.Expression\Quiron.Expression\bin\Release\net11.0\Quiron.Expression.dll" target="lib\net11.0\Quiron.Expression.dll" />
+    <file src="C:\Meus Projetos GUI\SGS V_W\Quiron.Expression\Quiron.Expression\quiron-package.ico" target="content\quiron-package.ico" />
+    <file src="C:\Meus Projetos GUI\SGS V_W\Quiron.Expression\Quiron.Expression\quiron-package.ico" target="contentFiles\any\net11.0\quiron-package.ico" />
+    <file src="C:\Meus Projetos GUI\SGS V_W\Quiron.Expression\Quiron.Expression\quiron-package.png" target="\quiron-package.png" />
+    <file src="C:\Meus Projetos GUI\SGS V_W\Quiron.Expression\README.md" target="\README.md" />
+  </files>
+</package>
